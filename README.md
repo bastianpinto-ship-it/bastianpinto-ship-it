@@ -2,9 +2,17 @@
 
 **Arquitecto · Magíster Integrado en Diseño Arquitectónico · USACH**
 
-Estudio cómo la infraestructura transforma el territorio chileno. Uso dibujo técnico, cartografía y programación para seguir dos preguntas. ¿Cómo se organiza la producción de salmón en un fiordo? ¿Qué explica la ubicación de los paraderos de Santiago?
+Investigo cómo las infraestructuras transforman el territorio chileno, desde la vereda y la vivienda colectiva hasta los centros de cultivo en los fiordos de Aysén. Trabajo con cartografía, dibujo técnico y análisis espacial.
 
 [**Portafolio web ↗**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/)　 /　 [Investigaciones y código](https://github.com/bastianpinto-ship-it/bastian-pinto-arq)　 /　 [Manual de Space Syntax](https://github.com/bastianpinto-ship-it/spacesyntax-manual)
+
+## [Investigación escrita](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/) · EN DESARROLLO
+
+- [La desigualdad suspendida en el aire](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#desigualdad) · Espacio público · Santiago · **EN DESARROLLO**
+- [Santiago traducido](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#lastarria) · Historia urbana · Lastarria · **EN DESARROLLO**
+- [Villa Frei para armar](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#villa-frei) · Vivienda colectiva · CORVI · **EN DESARROLLO**
+- [¿Dónde termina la red peatonal?](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#campus) · Space Syntax · Estación Central · **EN DESARROLLO**
+- [Pontón mitigador en Aysén](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/investigacion/#ponton) · Arquitectura acuícola · IMTA · **EN DESARROLLO**
 
 ---
 
