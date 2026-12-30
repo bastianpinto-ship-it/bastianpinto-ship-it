@@ -8,7 +8,19 @@ Estudio cómo la infraestructura transforma el territorio chileno. Uso dibujo t�
 
 ---
 
-<sub>01　 /　 INFRAESTRUCTURA PRODUCTIVA　　　 CHILE</sub>
+<sub>01　 /　 LIBRO　　　 LOS LAGOS · AYSÉN · MAGALLANES</sub>
+
+## Mar concesionado
+
+[![Portada de Mar concesionado, maqueta 02](https://raw.githubusercontent.com/bastianpinto-ship-it/bastian-pinto-arq/main/proyectos/mar-concesionado/portada.jpg)](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/mar-concesionado/Mar_concesionado_02_libro.pdf)
+
+¿Qué forma tiene una concesión de mar? Dibujé 1.318 concesiones salmoneras a la misma escala para comparar su geometría. En Palvitad, Chaitén, pasé del mapa regional al dibujo de un centro de cultivo de 24 jaulas.
+
+[**Leer el libro · PDF**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/mar-concesionado/Mar_concesionado_02_libro.pdf) · Maqueta 02 · Santiago, 2026 · 33 páginas · 24,3 MB
+
+---
+
+<sub>02　 /　 INFRAESTRUCTURA PRODUCTIVA　　　 CHILE</sub>
 
 ## Atlas de la salmonicultura en Chile
 
@@ -20,7 +32,7 @@ De la incubación de las ovas al transporte refrigerado, dibujé cada etapa de l
 
 ---
 
-<sub>02　 /　 CARTOGRAFÍA AMBIENTAL　　　 AYSÉN</sub>
+<sub>03　 /　 CARTOGRAFÍA AMBIENTAL　　　 AYSÉN</sub>
 
 ## Chile Environmental Atlas
 
@@ -32,7 +44,7 @@ A partir de mi tesis sobre un pontón mitigador en Aysén, desarrollé un atlas 
 
 ---
 
-<sub>03　 /　 MOVILIDAD URBANA　　　 CERRILLOS, SANTIAGO</sub>
+<sub>04　 /　 MOVILIDAD URBANA　　　 CERRILLOS, SANTIAGO</sub>
 
 ## ¿Dónde se ubican los paraderos?
 
