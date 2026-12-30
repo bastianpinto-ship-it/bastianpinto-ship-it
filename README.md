@@ -1,25 +1,43 @@
-# Bastián Pinto ARQ
+# Bastián Pinto Gallardo
 
-**Bastián Pinto Gallardo · Arquitectura, investigación territorial y visualización de datos.**
+**Arquitecto · Magíster Integrado en Diseño Arquitectónico · USACH**
 
-[**Explorar mi portafolio →**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/)
+Estudio cómo la infraestructura transforma el territorio chileno. Uso dibujo técnico, cartografía y programación para seguir dos preguntas. ¿Cómo se organiza la producción de salmón en un fiordo? ¿Qué explica la ubicación de los paraderos de Santiago?
 
-## Proyectos
-
-### Chile Environmental Atlas — Industrial Waste & Aquaculture
-
-Atlas interactivo derivado de mi investigación de magíster en arquitectura: «Infraestructura regenerativa: Pontón mitigador como solución basada en el sistema multitrófico para la salmonicultura de Aysén».
-
-Seis láminas editoriales, cartografía de declaraciones industriales, observatorio acuícola, series históricas y simulación exploratoria IMTA. React, TypeScript, MapLibre y ECharts. Edición pública con agregados autorizados y límites metodológicos explícitos.
-
-[Ver atlas](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/atlas/) · [Leer el caso de estudio](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/chile-environmental-atlas/)
-
-### Manual de Space Syntax — Cerrillos
-
-Manual académico de análisis configuracional urbano: conceptos, métricas e interpretación. Aplicación al caso Cerrillos en construcción.
-
-[Ver repositorio](https://github.com/bastianpinto-ship-it/spacesyntax-manual)
+[**Portafolio web ↗**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/)　 /　 [Investigaciones y código](https://github.com/bastianpinto-ship-it/bastian-pinto-arq)　 /　 [Manual de Space Syntax](https://github.com/bastianpinto-ship-it/spacesyntax-manual)
 
 ---
 
-*Architecture research, territorial analysis and data visualization. Based in the relationship between infrastructure, productive systems and the environment.*
+<sub>01　 /　 INFRAESTRUCTURA PRODUCTIVA　　　 CHILE</sub>
+
+## Atlas de la salmonicultura en Chile
+
+[![Axonometría de un fiordo con las instalaciones de la industria del salmón](https://raw.githubusercontent.com/bastianpinto-ship-it/bastian-pinto-arq/main/proyectos/atlas-salmonicultura/img/sintesis.jpg)](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/atlas-salmonicultura/)
+
+De la incubación de las ovas al transporte refrigerado, dibujé cada etapa de la cadena productiva. En la lámina 11 reuní las piezas en un fiordo hipotético para mostrar cómo se conectan las instalaciones de tierra y mar.
+
+[**Recorrer las 18 láminas**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/atlas-salmonicultura/) · [Dossier PDF](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/atlas-salmonicultura/pdf/atlas_salmonicultura_chile_liviano.pdf) · [Modelo Rhino y código Python](https://github.com/bastianpinto-ship-it/bastian-pinto-arq/tree/main/proyectos/atlas-salmonicultura/)
+
+---
+
+<sub>02　 /　 CARTOGRAFÍA AMBIENTAL　　　 AYSÉN</sub>
+
+## Chile Environmental Atlas
+
+[![Cartografía de los canales de Aysén y matriz de concesiones](https://raw.githubusercontent.com/bastianpinto-ship-it/bastian-pinto-arq/main/assets/atlas-aysen.png)](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/atlas/)
+
+A partir de mi tesis sobre un pontón mitigador en Aysén, desarrollé un atlas interactivo para explorar la actividad industrial y acuícola. Una simulación permite ensayar hipótesis sobre acuicultura multitrófica integrada.
+
+[**Explorar el mapa**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/atlas/) · [Método y límites](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/chile-environmental-atlas/)
+
+---
+
+<sub>03　 /　 MOVILIDAD URBANA　　　 CERRILLOS, SANTIAGO</sub>
+
+## ¿Dónde se ubican los paraderos?
+
+[![Integración y elección en la red de calles de Cerrillos](https://raw.githubusercontent.com/bastianpinto-ship-it/bastian-pinto-arq/main/proyectos/cerrillos-space-syntax/laminas/es/lamina_02_red_destacada.png)](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/cerrillos-space-syntax/)
+
+El 92 % de los paraderos está junto a las vías destacadas por Space Syntax. ¿Cuánto explica ese porcentaje si el 84 % de las calles también está junto a ellas? Al limitar la comparación a las calles con recorridos de buses, la diferencia deja de ser concluyente.
+
+[**Ver láminas en español e inglés**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/cerrillos-space-syntax/) · [Consultar el análisis y las tablas](https://github.com/bastianpinto-ship-it/cerrillos-paraderos)
