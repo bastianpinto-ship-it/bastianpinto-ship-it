@@ -24,7 +24,7 @@ Investigo cómo las infraestructuras transforman el territorio chileno, desde la
 
 ¿Qué forma tiene una concesión de mar? Dibujé 1.318 concesiones salmoneras a la misma escala para comparar su geometría. En Palvitad, Chaitén, pasé del mapa regional al dibujo de un centro de cultivo de 24 jaulas.
 
-[**Leer el libro · PDF**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/mar-concesionado/Mar_concesionado_02_libro.pdf) · Maqueta 02 · Santiago, 2026 · 33 páginas · 24,3 MB
+[**Leer el libro · PDF**](https://bastianpinto-ship-it.github.io/bastian-pinto-arq/proyectos/mar-concesionado/Mar_concesionado_02_libro.pdf) · Maqueta 02 · Santiago, 2026 · 31 páginas · 24,2 MB
 
 ---
 
